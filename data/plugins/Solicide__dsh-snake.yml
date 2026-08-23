@@ -1,0 +1,6 @@
+url: https://github.com/Solicide/dsh-snake
+name: Solicide/dsh-snake
+category: fun
+description:
+  zh: "在网页背景中游玩的贪吃鲸游戏：用方向键操纵蓝色鲸鱼吃金色 Token，空格开始或暂停，失败后可重来或退出。"
+  en: "A snake-style game played in the web page background. Steer a blue whale with arrow keys to eat golden tokens, press space to start or pause, and retry or exit after game over."
